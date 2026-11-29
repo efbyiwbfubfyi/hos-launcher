@@ -1,11 +1,9 @@
 {
   "versionCode": 5,
-  "versionName": "1.4",
+  "versionName": "1.4.1",
   "date": "2026-11-29",
   "downloadUrl": "https://raw.githubusercontent.com/efbyiwbfubfyi/hos-launcher/main/app-debug.apk",
   "changes": [
-    "Improved home screen",
-    "Fixed clock positioning",
-    "Improved glass UI"
+    "Added Blur at Search, close button, and settings button"
   ]
 }
