@@ -1,9 +1,14 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "date": "2026-11-29",
+  "versionCode": 10,
+  "versionName": "1.9",
+  "date": "2026-11-30",
   "downloadUrl": "https://raw.githubusercontent.com/efbyiwbfubfyi/hos-launcher/main/app-debug.apk",
   "changes": [
-    "Improved blur at Search, close button, and settings button intentsity"
+    "Added a frosted glass header for Settings.",
+    "Added a smooth fade-in effect when scrolling.",
+    "Added a centered title on the compact header.",
+    "Improved the glass back button appearance.",
+    "Improved system bar and status bar handling.",
+    "Fixed Settings header integration.",
   ]
 }
