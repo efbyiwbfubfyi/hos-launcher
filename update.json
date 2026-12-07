@@ -1,12 +1,10 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
-  "date": "2026-11-30",
+  "versionCode": 13,
+  "versionName": "1.12",
+  "date": "2026-12-07",
   "downloadUrl": "https://raw.githubusercontent.com/efbyiwbfubfyi/hos-launcher/main/app-debug.apk",
   "changes": [
-    "Improved folder opening animation with smoother scaling and fading effects.",
-    "Added smooth folder closing animation.",
-    "Added tap-outside-to-close functionality for open folders.",
-    "Improved folder interaction and animation responsiveness."
+    "Improved blurred at Edit Home Panel",
+    "Improved animation opening folder"
   ]
 }
