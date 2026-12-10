@@ -1,10 +1,19 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12",
-  "date": "2026-12-07",
+  "versionCode": 14,
+  "versionName": "1.13",
+  "date": "2026-12-10",
   "downloadUrl": "https://raw.githubusercontent.com/efbyiwbfubfyi/hos-launcher/main/app-debug.apk",
   "changes": [
-    "Improved blurred at Edit Home Panel",
-    "Improved animation opening folder"
+    "Fixed Battery Widget not appearing on the home screen",
+    "Added a dedicated widget layer",
+    "Fixed widgets disappearing when app icons refresh",
+    "Improved widget positioning to prevent overlapping",
+    "Added support for multiple widget pages",
+    "Improved widget page navigation",
+    "Enhanced Battery Management up to 120%",
+    "Enhanced CPU Management up to 120%",
+    "Enhanced RAM Management up to 120%",
+    "Improved system resource monitoring",
+    "Improved launcher performance and stability"
   ]
 }
