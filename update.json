@@ -1,19 +1,23 @@
 {
-  "versionCode": 14,
-  "versionName": "1.13",
-  "date": "2026-12-10",
+  "versionCode": 15,
+  "versionName": "1.14",
+  "date": "2026-12-11",
   "downloadUrl": "https://raw.githubusercontent.com/efbyiwbfubfyi/hos-launcher/main/app-debug.apk",
   "changes": [
-    "Fixed Battery Widget not appearing on the home screen",
-    "Added a dedicated widget layer",
-    "Fixed widgets disappearing when app icons refresh",
-    "Improved widget positioning to prevent overlapping",
-    "Added support for multiple widget pages",
-    "Improved widget page navigation",
-    "Enhanced Battery Management up to 120%",
-    "Enhanced CPU Management up to 120%",
-    "Enhanced RAM Management up to 120%",
-    "Improved system resource monitoring",
-    "Improved launcher performance and stability"
+    "Fixed bug app that cannot open",
+    "Added Widget Gallery with a redesigned interface",
+    "Added 6 custom widgets: Battery, Music, Calendar, Weather, Notes, and Compass",
+    "Added Android System Widget support",
+    "Redesigned Battery Widget with a realistic battery shape and live percentage",
+    "Added multi-page widget support",
+    "Added widget drag and drop positioning",
+    "Added flexible widget resizing",
+    "Added automatic widget placement to prevent overlapping",
+    "Added widget editing and removal controls",
+    "Added editable Notes Widget",
+    "Improved widget animations and touch interactions",
+    "Improved frosted glass widget appearance",
+    "Added automatic widget position saving",
+    "Improved overall widget management"
   ]
 }
